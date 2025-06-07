@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Desarrollo Web - Recursos</title>
+    <meta name="description" content="Recursos adicionales para el curso de desarrollo web. Herramientas, documentación, comunidades y libros recomendados.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>WebDev<span>Course</span></h1>
+                </a>
+            </div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="modulos.html">Módulos</a></li>
+                    <li><a href="proyecto.html">Proyecto</a></li>
+                    <li><a href="recursos.html" class="active">Recursos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button id="search-btn" aria-label="Buscar">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button id="theme-toggle" aria-label="Cambiar tema">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button id="menu-toggle" aria-label="Menú">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Búsqueda -->
+    <div id="search-overlay" class="hidden">
+        <div class="container">
+            <div class="search-header">
+                <h2>Buscar en el curso</h2>
+                <button id="close-search" aria-label="Cerrar búsqueda">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="search-content">
+                <input type="text" id="search-input" placeholder="Escribe para buscar...">
+                <div id="search-results"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <main>
+        <section class="resources-header">
+            <div class="container">
+                <h1>Recursos Adicionales</h1>
+                <p>Herramientas, documentación, comunidades y libros recomendados para complementar tu aprendizaje.</p>
+            </div>
+        </section>
+
+        <section id="herramientas" class="resources-section">
+            <div class="container">
+                <h2>Herramientas</h2>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Editores de Código</h3>
+                        <ul>
+                            <li><a href="https://code.visualstudio.com/" target="_blank">Visual Studio Code</a></li>
+                            <li><a href="https://www.sublimetext.com/" target="_blank">Sublime Text</a></li>
+                            <li><a href="https://atom.io/" target="_blank">Atom</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-browser"></i>
+                        </div>
+                        <h3>Navegadores y Herramientas</h3>
+                        <ul>
+                            <li><a href="https://www.google.com/chrome/" target="_blank">Google Chrome</a></li>
+                            <li><a href="https://www.mozilla.org/firefox/" target="_blank">Mozilla Firefox</a></li>
+                            <li><a href="https://developer.chrome.com/docs/devtools/" target="_blank">Chrome DevTools</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Entornos de Desarrollo</h3>
+                        <ul>
+                            <li><a href="https://codepen.io/" target="_blank">CodePen</a></li>
+                            <li><a href="https://jsfiddle.net/" target="_blank">JSFiddle</a></li>
+                            <li><a href="https://codesandbox.io/" target="_blank">CodeSandbox</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>Diseño y Prototipado</h3>
+                        <ul>
+                            <li><a href="https://www.figma.com/" target="_blank">Figma</a></li>
+                            <li><a href="https://www.sketch.com/" target="_blank">Sketch</a></li>
+                            <li><a href="https://www.adobe.com/products/xd.html" target="_blank">Adobe XD</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="documentacion" class="resources-section">
+            <div class="container">
+                <h2>Documentación</h2>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3>HTML</h3>
+                        <ul>
+                            <li><a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">MDN Web Docs - HTML</a></li>
+                            <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools - HTML</a></li>
+                            <li><a href="https://html.spec.whatwg.org/" target="_blank">HTML Living Standard</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h3>CSS</h3>
+                        <ul>
+                            <li><a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank">MDN Web Docs - CSS</a></li>
+                            <li><a href="https://www.w3schools.com/css/" target="_blank">W3Schools - CSS</a></li>
+                            <li><a href="https://css-tricks.com/" target="_blank">CSS-Tricks</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <ul>
+                            <li><a href="https://developer.mozilla.org/es/docs/Web/JavaScript" target="_blank">MDN Web Docs - JavaScript</a></li>
+                            <li><a href="https://www.w3schools.com/js/" target="_blank">W3Schools - JavaScript</a></li>
+                            <li><a href="https://javascript.info/" target="_blank">JavaScript.info</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Guías y Tutoriales</h3>
+                        <ul>
+                            <li><a href="https://www.freecodecamp.org/" target="_blank">freeCodeCamp</a></li>
+                            <li><a href="https://www.codecademy.com/" target="_blank">Codecademy</a></li>
+                            <li><a href="https://www.theodinproject.com/" target="_blank">The Odin Project</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="comunidades" class="resources-section">
+            <div class="container">
+                <h2>Comunidades</h2>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fab fa-stack-overflow"></i>
+                        </div>
+                        <h3>Foros y Q&A</h3>
+                        <ul>
+                            <li><a href="https://stackoverflow.com/" target="_blank">Stack Overflow</a></li>
+                            <li><a href="https://es.stackoverflow.com/" target="_blank">Stack Overflow en Español</a></li>
+                            <li><a href="https://dev.to/" target="_blank">DEV Community</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fab fa-reddit"></i>
+                        </div>
+                        <h3>Reddit</h3>
+                        <ul>
+                            <li><a href="https://www.reddit.com/r/webdev/" target="_blank">r/webdev</a></li>
+                            <li><a href="https://www.reddit.com/r/javascript/" target="_blank">r/javascript</a></li>
+                            <li><a href="https://www.reddit.com/r/css/" target="_blank">r/css</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fab fa-discord"></i>
+                        </div>
+                        <h3>Discord</h3>
+                        <ul>
+                            <li><a href="https://discord.gg/programming" target="_blank">The Programmer's Hangout</a></li>
+                            <li><a href="https://discord.gg/devcord" target="_blank">Devcord</a></li>
+                            <li><a href="https://discord.gg/KYmHGm4" target="_blank">Web Dev / Design</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Grupos y Meetups</h3>
+                        <ul>
+                            <li><a href="https://www.meetup.com/topics/web-development/" target="_blank">Meetup - Web Development</a></li>
+                            <li><a href="https://www.facebook.com/groups/free.code.camp.buenos.aires/" target="_blank">freeCodeCamp Local Groups</a></li>
+                            <li><a href="https://www.codebar.io/" target="_blank">Codebar</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="libros" class="resources-section">
+            <div class="container">
+                <h2>Libros</h2>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>HTML y CSS</h3>
+                        <ul>
+                            <li>"HTML and CSS: Design and Build Websites" - Jon Duckett</li>
+                            <li>"CSS: The Definitive Guide" - Eric A. Meyer</li>
+                            <li>"Learning Web Design" - Jennifer Niederst Robbins</li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <ul>
+                            <li>"Eloquent JavaScript" - Marijn Haverbeke</li>
+                            <li>"You Don't Know JS" - Kyle Simpson</li>
+                            <li>"JavaScript: The Good Parts" - Douglas Crockford</li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Diseño Web</h3>
+                        <ul>
+                            <li>"Don't Make Me Think" - Steve Krug</li>
+                            <li>"Responsive Web Design" - Ethan Marcotte</li>
+                            <li>"Mobile First" - Luke Wroblewski</li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Desarrollo Web Avanzado</h3>
+                        <ul>
+                            <li>"Learning React" - Alex Banks & Eve Porcello</li>
+                            <li>"Node.js Design Patterns" - Mario Casciaro</li>
+                            <li>"Web Development with Node and Express" - Ethan Brown</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources-cta">
+            <div class="container">
+                <h2>¿Quieres sugerir un recurso?</h2>
+                <p>Si conoces algún recurso útil que no está en esta lista, ¡compártelo con nosotros!</p>
+                <a href="contacto.html" class="btn btn-primary">Sugerir Recurso</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>WebDev<span>Course</span></h2>
+                    <p>Aprende desarrollo web desde cero con nuestro curso completo.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Navegación</h3>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="modulos.html">Módulos</a></li>
+                            <li><a href="proyecto.html">Proyecto</a></li>
+                            <li><a href="recursos.html">Recursos</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Módulos</h3>
+                        <ul>
+                            <li><a href="html.html">HTML</a></li>
+                            <li><a href="css.html">CSS</a></li>
+                            <li><a href="javascript.html">JavaScript</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Recursos</h3>
+                        <ul>
+                            <li><a href="recursos.html#herramientas">Herramientas</a></li>
+                            <li><a href="recursos.html#documentacion">Documentación</a></li>
+                            <li><a href="recursos.html#comunidades">Comunidades</a></li>
+                            <li><a href="recursos.html#libros">Libros</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contacto</h3>
+                        <ul>
+                            <li><a href="mailto:info@webdevcourse.com"><i class="fas fa-envelope"></i> info@webdevcourse.com</a></li>
+                            <li><a href="https://twitter.com/webdevcourse"><i class="fab fa-twitter"></i> Twitter</a></li>
+                            <li><a href="https://github.com/webdevcourse"><i class="fab fa-github"></i> GitHub</a></li>
+                            <li><a href="https://www.youtube.com/webdevcourse"><i class="fab fa-youtube"></i> YouTube</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 WebDevCourse. Todos los derechos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Volver Arriba -->
+    <a href="#" id="back-to-top" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+

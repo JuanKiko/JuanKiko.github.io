@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Desarrollo Web - Módulos</title>
+    <meta name="description" content="Explora los módulos del curso de desarrollo web: HTML, CSS y JavaScript.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/prism.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>WebDev<span>Course</span></h1>
+                </a>
+            </div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="modulos.html" class="active">Módulos</a></li>
+                    <li><a href="proyecto.html">Proyecto</a></li>
+                    <li><a href="recursos.html">Recursos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button id="search-btn" aria-label="Buscar">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button id="theme-toggle" aria-label="Cambiar tema">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button id="menu-toggle" aria-label="Menú">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Búsqueda -->
+    <div id="search-overlay" class="hidden">
+        <div class="container">
+            <div class="search-header">
+                <h2>Buscar en el curso</h2>
+                <button id="close-search" aria-label="Cerrar búsqueda">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="search-content">
+                <input type="text" id="search-input" placeholder="Escribe para buscar...">
+                <div id="search-results"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página Principal -->
+    <main id="modules-page">
+        <!-- Cabecera de Página -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Módulos del Curso</h1>
+                <p>Explora los diferentes módulos del curso y aprende desarrollo web paso a paso.</p>
+            </div>
+        </section>
+
+        <!-- Navegación de Módulos -->
+        <section class="modules-navigation">
+            <div class="container">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="overview">Vista General</button>
+                    <button class="tab-btn" data-tab="html">HTML</button>
+                    <button class="tab-btn" data-tab="css">CSS</button>
+                    <button class="tab-btn" data-tab="javascript">JavaScript</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contenido de Módulos -->
+        <section class="modules-content">
+            <div class="container">
+                <!-- Vista General -->
+                <div class="tab-content active" id="overview">
+                    <div class="module-overview">
+                        <h2>Estructura del Curso</h2>
+                        <p>Este curso está diseñado para llevarte desde los conceptos básicos hasta las técnicas avanzadas en el desarrollo de páginas web. Aprenderás los fundamentos de HTML, CSS y JavaScript, así como frameworks modernos y mejores prácticas de diseño web responsive.</p>
+                        
+                        <div class="course-structure">
+                            <div class="structure-item">
+                                <div class="structure-icon">
+                                    <i class="fas fa-1"></i>
+                                </div>
+                                <div class="structure-content">
+                                    <h3>Fundamentos del Desarrollo Web</h3>
+                                    <p>Introducción al desarrollo web, herramientas necesarias y configuración del entorno.</p>
+                                </div>
+                            </div>
+                            <div class="structure-item">
+                                <div class="structure-icon">
+                                    <i class="fas fa-2"></i>
+                                </div>
+                                <div class="structure-content">
+                                    <h3>HTML: La Estructura de la Web</h3>
+                                    <p>Sintaxis básica, etiquetas principales, estructura semántica, formularios y HTML5.</p>
+                                </div>
+                            </div>
+                            <div class="structure-item">
+                                <div class="structure-icon">
+                                    <i class="fas fa-3"></i>
+                                </div>
+                                <div class="structure-content">
+                                    <h3>CSS: Estilizando tu Sitio Web</h3>
+                                    <p>Selectores, propiedades, modelo de caja, Flexbox, Grid, animaciones y responsive design.</p>
+                                </div>
+                            </div>
+                            <div class="structure-item">
+                                <div class="structure-icon">
+                                    <i class="fas fa-4"></i>
+                                </div>
+                                <div class="structure-content">
+                                    <h3>JavaScript: Añadiendo Interactividad</h3>
+                                    <p>Sintaxis básica, funciones, eventos, manipulación del DOM, asincronía y APIs web.</p>
+                                </div>
+                            </div>
+                            <div class="structure-item">
+                                <div class="structure-icon">
+                                    <i class="fas fa-5"></i>
+                                </div>
+                                <div class="structure-content">
+                                    <h3>Proyecto Práctico</h3>
+                                    <p>Aplicación de todos los conocimientos en un proyecto real de sitio web personal.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="modules-grid">
+                            <div class="module-card">
+                                <div class="module-icon html-icon">
+                                    <i class="fab fa-html5"></i>
+                                </div>
+                                <h3>HTML</h3>
+                                <p>Estructura y semántica para crear el esqueleto de tus páginas web.</p>
+                                <div class="module-details">
+                                    <span><i class="fas fa-book"></i> 5 lecciones</span>
+                                    <span><i class="fas fa-clock"></i> 3 horas</span>
+                                </div>
+                                <a href="html.html" class="btn btn-outline">Ver módulo</a>
+                            </div>
+                            <div class="module-card">
+                                <div class="module-icon css-icon">
+                                    <i class="fab fa-css3-alt"></i>
+                                </div>
+                                <h3>CSS</h3>
+                                <p>Estilos y diseño para hacer que tus páginas web se vean increíbles.</p>
+                                <div class="module-details">
+                                    <span><i class="fas fa-book"></i> 7 lecciones</span>
+                                    <span><i class="fas fa-clock"></i> 4 horas</span>
+                                </div>
+                                <a href="css.html" class="btn btn-outline">Ver módulo</a>
+                            </div>
+                            <div class="module-card">
+                                <div class="module-icon js-icon">
+                                    <i class="fab fa-js"></i>
+                                </div>
+                                <h3>JavaScript</h3>
+                                <p>Interactividad y funcionalidad para crear experiencias web dinámicas.</p>
+                                <div class="module-details">
+                                    <span><i class="fas fa-book"></i> 8 lecciones</span>
+                                    <span><i class="fas fa-clock"></i> 5 horas</span>
+                                </div>
+                                <a href="javascript.html" class="btn btn-outline">Ver módulo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HTML -->
+                <div class="tab-content" id="html">
+                    <div class="module-content">
+                        <div class="module-header">
+                            <div class="module-icon html-icon large">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <div class="module-title">
+                                <h2>HTML: La Estructura de la Web</h2>
+                                <p>Aprende a crear la estructura de tus páginas web con HTML.</p>
+                            </div>
+                        </div>
+
+                        <div class="module-description">
+                            <p>HTML (HyperText Markup Language) es el lenguaje estándar para crear páginas web. Es la base de cualquier sitio web y define la estructura del contenido mediante una serie de elementos representados por etiquetas.</p>
+                            <p>En este módulo aprenderás desde los conceptos básicos hasta las características avanzadas de HTML5, incluyendo estructura semántica, formularios, multimedia y más.</p>
+                        </div>
+
+                        <div class="lessons-list">
+                            <h3>Lecciones</h3>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>1. Introducción a HTML</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 30 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende qué es HTML, su evolución y cómo funciona en la web.</p>
+                                    <ul>
+                                        <li>¿Qué es HTML?</li>
+                                        <li>Evolución de HTML</li>
+                                        <li>Herramientas necesarias</li>
+                                    </ul>
+                                    <a href="html.html#introduccion" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>2. Estructura Básica de un Documento HTML</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 45 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende la estructura básica de un documento HTML y sus elementos principales.</p>
+                                    <ul>
+                                        <li>Declaración DOCTYPE</li>
+                                        <li>Elementos html, head y body</li>
+                                        <li>Metadatos y título</li>
+                                    </ul>
+                                    <a href="html.html#estructura" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>3. Elementos HTML Básicos</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 1 hora</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Conoce los elementos básicos de HTML para crear contenido web.</p>
+                                    <ul>
+                                        <li>Encabezados y párrafos</li>
+                                        <li>Enlaces e imágenes</li>
+                                        <li>Listas y tablas</li>
+                                    </ul>
+                                    <a href="html.html#elementos" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>4. Formularios HTML</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 1 hora</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende a crear formularios interactivos para recopilar información de los usuarios.</p>
+                                    <ul>
+                                        <li>Estructura de formularios</li>
+                                        <li>Tipos de inputs</li>
+                                        <li>Validación de formularios</li>
+                                    </ul>
+                                    <a href="html.html#formularios" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>5. HTML5 y Semántica</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 45 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Descubre las nuevas características de HTML5 y la importancia de la semántica.</p>
+                                    <ul>
+                                        <li>Elementos semánticos</li>
+                                        <li>Audio y video</li>
+                                        <li>Canvas y SVG</li>
+                                    </ul>
+                                    <a href="html.html#html5" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="module-example">
+                            <h3>Ejemplo de Código</h3>
+                            <div class="code-block">
+                                <div class="code-header">
+                                    <span>HTML</span>
+                                    <button class="copy-btn" aria-label="Copiar código">
+                                        <i class="fas fa-copy"></i>
+                                    </button>
+                                </div>
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Mi Primera Página Web&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Bienvenido a Mi Sitio&lt;/h1&gt;
+        &lt;nav&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Acerca de&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Contacto&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+    
+    &lt;main&gt;
+        &lt;section&gt;
+            &lt;h2&gt;Acerca de Nosotros&lt;/h2&gt;
+            &lt;p&gt;Somos una empresa dedicada a...&lt;/p&gt;
+            &lt;img src="imagen.jpg" alt="Nuestra empresa"&gt;
+        &lt;/section&gt;
+        
+        &lt;section&gt;
+            &lt;h2&gt;Nuestros Servicios&lt;/h2&gt;
+            &lt;ul&gt;
+                &lt;li&gt;Servicio 1&lt;/li&gt;
+                &lt;li&gt;Servicio 2&lt;/li&gt;
+                &lt;li&gt;Servicio 3&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;&copy; 2025 Mi Sitio Web&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="module-resources">
+                            <h3>Recursos Adicionales</h3>
+                            <ul class="resources-list">
+                                <li>
+                                    <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        MDN Web Docs - HTML
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.w3schools.com/html/" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        W3Schools - HTML Tutorial
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://validator.w3.org/" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        W3C HTML Validator
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="module-navigation">
+                            <a href="html.html" class="btn btn-primary">Ver módulo completo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="tab-content" id="css">
+                    <div class="module-content">
+                        <div class="module-header">
+                            <div class="module-icon css-icon large">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <div class="module-title">
+                                <h2>CSS: Estilizando tu Sitio Web</h2>
+                                <p>Aprende a dar estilo y diseño a tus páginas web con CSS.</p>
+                            </div>
+                        </div>
+
+                        <div class="module-description">
+                            <p>CSS (Cascading Style Sheets) es un lenguaje de hojas de estilo utilizado para describir la presentación de un documento escrito en HTML. CSS describe cómo los elementos deben ser renderizados en pantalla, en papel, o en otros medios.</p>
+                            <p>En este módulo aprenderás desde los conceptos básicos de CSS hasta técnicas avanzadas como Flexbox, Grid, animaciones y diseño responsive.</p>
+                        </div>
+
+                        <div class="lessons-list">
+                            <h3>Lecciones</h3>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>1. Introducción a CSS</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 30 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende qué es CSS, su evolución y cómo se integra con HTML.</p>
+                                    <ul>
+                                        <li>¿Qué es CSS?</li>
+                                        <li>Evolución de CSS</li>
+                                        <li>Formas de incluir CSS en HTML</li>
+                                    </ul>
+                                    <a href="css.html#introduccion" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>2. Selectores y Propiedades</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 45 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende a seleccionar elementos HTML y aplicar estilos con propiedades CSS.</p>
+                                    <ul>
+                                        <li>Selectores básicos y avanzados</li>
+                                        <li>Propiedades de texto y color</li>
+                                        <li>Especificidad y cascada</li>
+                                    </ul>
+                                    <a href="css.html#selectores" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>3. Modelo de Caja y Layout</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 1 hora</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Comprende el modelo de caja y cómo crear layouts en CSS.</p>
+                                    <ul>
+                                        <li>Modelo de caja (margin, padding, border)</li>
+                                        <li>Posicionamiento (static, relative, absolute, fixed)</li>
+                                        <li>Display y float</li>
+                                    </ul>
+                                    <a href="css.html#modelo-caja" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>4. Flexbox y Grid</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 1 hora</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Domina los sistemas de layout modernos: Flexbox y Grid.</p>
+                                    <ul>
+                                        <li>Flexbox para layouts unidimensionales</li>
+                                        <li>Grid para layouts bidimensionales</li>
+                                        <li>Combinación de Flexbox y Grid</li>
+                                    </ul>
+                                    <a href="css.html#flexbox-grid" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>5. Responsive Design</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 45 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende a crear sitios web que se adapten a diferentes dispositivos.</p>
+                                    <ul>
+                                        <li>Media queries</li>
+                                        <li>Unidades relativas (em, rem, %)</li>
+                                        <li>Imágenes y videos responsive</li>
+                                    </ul>
+                                    <a href="css.html#responsive" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>6. Transformaciones y Animaciones</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 45 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Añade movimiento y efectos visuales a tus páginas web.</p>
+                                    <ul>
+                                        <li>Transiciones</li>
+                                        <li>Transformaciones 2D y 3D</li>
+                                        <li>Animaciones con @keyframes</li>
+                                    </ul>
+                                    <a href="css.html#animaciones" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>7. CSS Moderno y Metodologías</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 30 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Explora características modernas de CSS y metodologías de organización.</p>
+                                    <ul>
+                                        <li>Variables CSS (Custom Properties)</li>
+                                        <li>Metodologías (BEM, SMACSS)</li>
+                                        <li>Preprocesadores (SASS, LESS)</li>
+                                    </ul>
+                                    <a href="css.html#css-moderno" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="module-example">
+                            <h3>Ejemplo de Código</h3>
+                            <div class="code-block">
+                                <div class="code-header">
+                                    <span>CSS</span>
+                                    <button class="copy-btn" aria-label="Copiar código">
+                                        <i class="fas fa-copy"></i>
+                                    </button>
+                                </div>
+<pre><code class="language-css">/* Variables CSS */
+:root {
+    --color-primary: #3498db;
+    --color-secondary: #2ecc71;
+    --color-text: #333;
+    --font-main: 'Open Sans', sans-serif;
+    --spacing: 20px;
+}
+
+/* Estilos generales */
+body {
+    font-family: var(--font-main);
+    color: var(--color-text);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing);
+}
+
+/* Flexbox ejemplo */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.flex-item {
+    flex: 1 1 300px;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+}
+
+/* Grid ejemplo */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-gap: 20px;
+}
+
+.grid-item {
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+}
+
+/* Media query para responsive */
+@media screen and (max-width: 768px) {
+    .flex-container {
+        flex-direction: column;
+    }
+    
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="module-resources">
+                            <h3>Recursos Adicionales</h3>
+                            <ul class="resources-list">
+                                <li>
+                                    <a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        MDN Web Docs - CSS
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://css-tricks.com/" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        CSS-Tricks
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://flexboxfroggy.com/" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        Flexbox Froggy (Juego)
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://cssgridgarden.com/" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        Grid Garden (Juego)
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="module-navigation">
+                            <a href="css.html" class="btn btn-primary">Ver módulo completo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="tab-content" id="javascript">
+                    <div class="module-content">
+                        <div class="module-header">
+                            <div class="module-icon js-icon large">
+                                <i class="fab fa-js"></i>
+                            </div>
+                            <div class="module-title">
+                                <h2>JavaScript: Añadiendo Interactividad</h2>
+                                <p>Aprende a crear páginas web dinámicas e interactivas con JavaScript.</p>
+                            </div>
+                        </div>
+
+                        <div class="module-description">
+                            <p>JavaScript es un lenguaje de programación que permite implementar funcionalidades complejas en páginas web. Es uno de los tres pilares del desarrollo web junto con HTML y CSS, y permite añadir interactividad a las páginas web.</p>
+                            <p>En este módulo aprenderás desde los conceptos básicos de JavaScript hasta técnicas avanzadas como manipulación del DOM, asincronía y uso de APIs web.</p>
+                        </div>
+
+                        <div class="lessons-list">
+                            <h3>Lecciones</h3>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>1. Introducción a JavaScript</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 30 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende qué es JavaScript, su evolución y cómo se integra con HTML y CSS.</p>
+                                    <ul>
+                                        <li>¿Qué es JavaScript?</li>
+                                        <li>Evolución de JavaScript</li>
+                                        <li>Formas de incluir JavaScript en HTML</li>
+                                    </ul>
+                                    <a href="javascript.html#introduccion" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>2. Sintaxis Básica y Variables</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 45 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende la sintaxis básica de JavaScript y cómo trabajar con variables.</p>
+                                    <ul>
+                                        <li>Variables (var, let, const)</li>
+                                        <li>Tipos de datos</li>
+                                        <li>Operadores</li>
+                                    </ul>
+                                    <a href="javascript.html#sintaxis" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>3. Estructuras de Control</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 45 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende a controlar el flujo de ejecución de tu código.</p>
+                                    <ul>
+                                        <li>Condicionales (if, else, switch)</li>
+                                        <li>Bucles (for, while, do-while)</li>
+                                        <li>Funciones y ámbito</li>
+                                    </ul>
+                                    <a href="javascript.html#estructuras" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>4. Objetos y Arrays</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 1 hora</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Trabaja con estructuras de datos complejas en JavaScript.</p>
+                                    <ul>
+                                        <li>Objetos y propiedades</li>
+                                        <li>Arrays y métodos</li>
+                                        <li>Métodos de array modernos (map, filter, reduce)</li>
+                                    </ul>
+                                    <a href="javascript.html#objetos-arrays" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>5. Manipulación del DOM</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 1 hora</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Aprende a interactuar con el HTML y CSS desde JavaScript.</p>
+                                    <ul>
+                                        <li>Selección de elementos</li>
+                                        <li>Modificación de contenido y atributos</li>
+                                        <li>Eventos y event listeners</li>
+                                    </ul>
+                                    <a href="javascript.html#dom" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>6. Asincronía en JavaScript</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 1 hora</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Comprende y trabaja con operaciones asíncronas en JavaScript.</p>
+                                    <ul>
+                                        <li>Callbacks</li>
+                                        <li>Promesas</li>
+                                        <li>Async/Await</li>
+                                    </ul>
+                                    <a href="javascript.html#asincronia" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>7. APIs Web</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 45 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Utiliza APIs web comunes para añadir funcionalidades a tus páginas.</p>
+                                    <ul>
+                                        <li>Fetch API</li>
+                                        <li>LocalStorage y SessionStorage</li>
+                                        <li>Geolocalización</li>
+                                    </ul>
+                                    <a href="javascript.html#apis" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                            <div class="lesson-item">
+                                <div class="lesson-header">
+                                    <h4>8. JavaScript Moderno</h4>
+                                    <span class="lesson-duration"><i class="fas fa-clock"></i> 30 min</span>
+                                </div>
+                                <div class="lesson-content">
+                                    <p>Explora características modernas de JavaScript (ES6+).</p>
+                                    <ul>
+                                        <li>Arrow functions</li>
+                                        <li>Destructuring</li>
+                                        <li>Módulos</li>
+                                        <li>Classes</li>
+                                    </ul>
+                                    <a href="javascript.html#moderno" class="btn btn-sm">Ver lección</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="module-example">
+                            <h3>Ejemplo de Código</h3>
+                            <div class="code-block">
+                                <div class="code-header">
+                                    <span>JavaScript</span>
+                                    <button class="copy-btn" aria-label="Copiar código">
+                                        <i class="fas fa-copy"></i>
+                                    </button>
+                                </div>
+<pre><code class="language-javascript">// Esperar a que el DOM esté completamente cargado
+document.addEventListener('DOMContentLoaded', function() {
+    // Seleccionar elementos
+    const form = document.getElementById('contactForm');
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+    const messageInput = document.getElementById('message');
+    const submitButton = document.querySelector('button[type="submit"]');
+    const notification = document.createElement('div');
+    
+    // Añadir clase y estilo inicial a la notificación
+    notification.className = 'notification';
+    notification.style.display = 'none';
+    form.appendChild(notification);
+    
+    // Función para validar email
+    function isValidEmail(email) {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        return emailRegex.test(email);
+    }
+    
+    // Función para mostrar notificación
+    function showNotification(message, isSuccess) {
+        notification.textContent = message;
+        notification.className = `notification ${isSuccess ? 'success' : 'error'}`;
+        notification.style.display = 'block';
+        
+        // Ocultar después de 3 segundos
+        setTimeout(() => {
+            notification.style.display = 'none';
+        }, 3000);
+    }
+    
+    // Event listener para el formulario
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        
+        // Validar campos
+        if (!nameInput.value.trim()) {
+            showNotification('Por favor, introduce tu nombre', false);
+            nameInput.focus();
+            return;
+        }
+        
+        if (!isValidEmail(emailInput.value)) {
+            showNotification('Por favor, introduce un email válido', false);
+            emailInput.focus();
+            return;
+        }
+        
+        if (!messageInput.value.trim()) {
+            showNotification('Por favor, introduce un mensaje', false);
+            messageInput.focus();
+            return;
+        }
+        
+        // Simular envío (en un caso real, aquí iría una petición fetch)
+        submitButton.disabled = true;
+        submitButton.textContent = 'Enviando...';
+        
+        // Simular respuesta del servidor después de 1.5 segundos
+        setTimeout(() => {
+            showNotification('¡Mensaje enviado con éxito!', true);
+            form.reset();
+            submitButton.disabled = false;
+            submitButton.textContent = 'Enviar';
+        }, 1500);
+    });
+});</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="module-resources">
+                            <h3>Recursos Adicionales</h3>
+                            <ul class="resources-list">
+                                <li>
+                                    <a href="https://developer.mozilla.org/es/docs/Web/JavaScript" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        MDN Web Docs - JavaScript
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://javascript.info/" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        JavaScript.info
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://eloquentjavascript.net/" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        Eloquent JavaScript (Libro)
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://github.com/getify/You-Dont-Know-JS" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        You Don't Know JS (Libro)
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="module-navigation">
+                            <a href="javascript.html" class="btn btn-primary">Ver módulo completo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progreso del Curso -->
+        <section class="course-progress">
+            <div class="container">
+                <h2>Tu Progreso</h2>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 25%"></div>
+                    </div>
+                    <div class="progress-stats">
+                        <span class="progress-percentage">25%</span>
+                        <span class="progress-details">5 de 20 lecciones completadas</span>
+                    </div>
+                </div>
+                <div class="progress-modules">
+                    <div class="progress-module">
+                        <div class="module-progress-icon html-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <div class="module-progress-bar">
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 60%"></div>
+                            </div>
+                            <span>HTML: 3/5 lecciones</span>
+                        </div>
+                    </div>
+                    <div class="progress-module">
+                        <div class="module-progress-icon css-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <div class="module-progress-bar">
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 28%"></div>
+                            </div>
+                            <span>CSS: 2/7 lecciones</span>
+                        </div>
+                    </div>
+                    <div class="progress-module">
+                        <div class="module-progress-icon js-icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <div class="module-progress-bar">
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 0%"></div>
+                            </div>
+                            <span>JavaScript: 0/8 lecciones</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="progress-actions">
+                    <a href="html.html#elementos" class="btn btn-primary">Continuar Aprendiendo</a>
+                    <button id="reset-progress" class="btn btn-outline">Reiniciar Progreso</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>WebDev<span>Course</span></h2>
+                    <p>Aprende desarrollo web desde cero con nuestro curso completo.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Navegación</h3>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="modulos.html">Módulos</a></li>
+                            <li><a href="proyecto.html">Proyecto</a></li>
+                            <li><a href="recursos.html">Recursos</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Módulos</h3>
+                        <ul>
+                            <li><a href="html.html">HTML</a></li>
+                            <li><a href="css.html">CSS</a></li>
+                            <li><a href="javascript.html">JavaScript</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Recursos</h3>
+                        <ul>
+                            <li><a href="recursos.html#herramientas">Herramientas</a></li>
+                            <li><a href="recursos.html#documentacion">Documentación</a></li>
+                            <li><a href="recursos.html#comunidades">Comunidades</a></li>
+                            <li><a href="recursos.html#libros">Libros</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contacto</h3>
+                        <ul>
+                            <li><a href="mailto:info@webdevcourse.com"><i class="fas fa-envelope"></i> info@webdevcourse.com</a></li>
+                            <li><a href="https://twitter.com/webdevcourse"><i class="fab fa-twitter"></i> Twitter</a></li>
+                            <li><a href="https://github.com/webdevcourse"><i class="fab fa-github"></i> GitHub</a></li>
+                            <li><a href="https://www.youtube.com/webdevcourse"><i class="fab fa-youtube"></i> YouTube</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 WebDevCourse. Todos los derechos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Volver Arriba -->
+    <a href="#" id="back-to-top" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/prism.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/modules.js"></script>
+</body>
+</html>
+

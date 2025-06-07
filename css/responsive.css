@@ -1,0 +1,269 @@
+/* Responsive Styles */
+
+/* Tablets grandes y laptops pequeñas */
+@media screen and (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* Tablets */
+@media screen and (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+    
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+    }
+    
+    h3 {
+        font-size: 1.4rem;
+    }
+    
+    /* Header */
+    #menu-toggle {
+        display: flex;
+    }
+    
+    #main-nav ul {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background-color: var(--color-bg);
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding-top: 40px;
+        transition: var(--transition-normal);
+        z-index: 999;
+    }
+    
+    body.dark-theme #main-nav ul {
+        background-color: var(--color-dark-bg);
+    }
+    
+    #main-nav.active ul {
+        left: 0;
+    }
+    
+    #main-nav ul li {
+        margin: 15px 0;
+    }
+    
+    #menu-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    
+    #menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    #menu-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    
+    /* Hero Section */
+    #hero .container {
+        flex-direction: column;
+    }
+    
+    .hero-content {
+        padding-right: 0;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+    
+    /* Modules Grid */
+    .modules-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Project Preview */
+    #project-preview .container {
+        flex-direction: column;
+    }
+    
+    .project-content {
+        margin-bottom: 40px;
+        text-align: center;
+    }
+    
+    .project-features {
+        display: inline-block;
+        text-align: left;
+    }
+    
+    /* Footer */
+    .footer-content {
+        flex-direction: column;
+    }
+    
+    .footer-logo {
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    
+    .footer-links {
+        flex-wrap: wrap;
+    }
+    
+    .footer-column {
+        flex: 1 0 50%;
+        margin-bottom: 30px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+    }
+    
+    .footer-bottom-links {
+        margin-top: 15px;
+    }
+    
+    /* Module Content */
+    .module-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .module-icon.large {
+        margin-bottom: 20px;
+    }
+}
+
+/* Móviles grandes */
+@media screen and (max-width: 768px) {
+    .container {
+        max-width: 540px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.6rem;
+    }
+    
+    .section-title {
+        margin-bottom: 30px;
+    }
+    
+    /* Hero Section */
+    #hero {
+        padding: 120px 0 60px;
+    }
+    
+    .hero-content h2 {
+        font-size: 2.2rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+    }
+    
+    /* Features Grid */
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Modules Grid */
+    .modules-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Testimonials */
+    .testimonial-author img {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* Course Progress */
+    .progress-actions {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .progress-actions .btn {
+        width: 100%;
+    }
+    
+    /* Back to Top */
+    #back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Móviles pequeños */
+@media screen and (max-width: 576px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    /* Page Header */
+    .page-header {
+        padding: 120px 0 40px;
+    }
+    
+    /* Tabs */
+    .tab-btn {
+        padding: 12px 15px;
+        font-size: 0.9rem;
+    }
+    
+    /* Lesson Item */
+    .lesson-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .lesson-duration {
+        margin-top: 5px;
+    }
+    
+    /* Module Details */
+    .module-details {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    /* Progress Module */
+    .progress-module {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .module-progress-icon {
+        margin-bottom: 10px;
+    }
+    
+    /* Footer */
+    .footer-column {
+        flex: 1 0 100%;
+    }
+}
+
